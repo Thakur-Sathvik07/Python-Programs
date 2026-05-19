@@ -1,3 +1,4 @@
+/*This is Prime Number code*/
 num = int(input("Enter a number: "))
 
 if num > 1:
